@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Provenance-Tiered Database Serve-Override CMS over Immutable Container Assets"
+abstract: >-
+  This defensive publication discloses a content-management mechanism that overlays a database "serve-override" onto an immutable set of files baked into a container image. A GET-only resolver keyed on (slug, locale, audience) returns a published database row when one exists and otherwise falls through to the baked file, so the image remains the read-only floor and the pod is never written at runtime. Two structural properties distinguish the mechanism. First, a reserved-slug set (authentication and session paths) is never overridable, guaranteeing that security-critical routes always execute baked code. Second, a per-row provenance enumeration (admin_ui, external_api, ai_agent, migration) selects the response security tier at serve time: untrusted provenances are sanitized at write into a separate served column and served under a strict Content-Security-Policy, while byte-trusted migrated rows serve like the baked originals. AI authorship is a distinct provenance tier structurally forced, via a mandatory tool call, into sanitize-on-write drafts. Writes are transactional with an append-only version audit. Disclosed 2026-07-03. Published 2026-07-03 to establish dated public prior art.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-07-03"
+license: AGPL-3.0-or-later
+keywords:
+  - content management system
+  - data provenance
+  - content security policy
+  - serve-time sanitization
+  - immutable infrastructure
+  - sanitize-on-write
+  - LLM authoring
+  - defensive publication
+repository-code: "https://github.com/gusitllc/provenance-tiered-serve-override-cms"

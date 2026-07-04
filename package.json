@@ -1,0 +1,27 @@
+{
+  "name": "provenance-tiered-serve-override-cms",
+  "version": "1.0.0",
+  "description": "Defensive-publication reference implementation: A GET-only content overlay in which each stored row's data provenance selects the serve-time sanitization and Content-Security-Policy tier, with AI authorship as a first-class provenance tier structurally forced through sanitize-on-write drafts.",
+  "license": "AGPL-3.0-or-later",
+  "private": false,
+  "type": "module",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "homepage": "https://github.com/gusitllc/provenance-tiered-serve-override-cms",
+  "keywords": [
+    "content management system",
+    "data provenance",
+    "content security policy",
+    "serve-time sanitization",
+    "immutable infrastructure",
+    "sanitize-on-write",
+    "LLM authoring",
+    "defensive publication"
+  ],
+  "scripts": {
+    "start": "node src/example.js",
+    "test": "node src/example.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

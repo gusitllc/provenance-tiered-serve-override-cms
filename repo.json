@@ -1,0 +1,14 @@
+{
+  "name": "provenance-tiered-serve-override-cms",
+  "description": "A GET-only content overlay in which each stored row's data provenance selects the serve-time sanitization and Content-Security-Policy tier, with AI authorship as a first-class provenance tier structurally forced through sanitize-on-write drafts.",
+  "topics": [
+    "defensive-publication",
+    "prior-art",
+    "cms",
+    "content-security-policy",
+    "data-provenance",
+    "immutable-infrastructure"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}
